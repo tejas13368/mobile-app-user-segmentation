@@ -237,12 +237,5 @@ Original file is located at
 # Commented out IPython magic to ensure Python compatibility.
 # %cd /content/mobile-app-user-segmentation
 
-!git config --global user.name "Tejas"
-!git config --global user.email "tejasborate82@gmail.com"
-!git remote set-url origin https://tejas13368:YOUR_ACTUAL_PAT@github.com/tejas13368/mobile-app-user-segmentation.git
 
-!git status
-!git add app.py requirements.txt .gitignore data/processed/ outputs/
-!git commit -m "Add Streamlit UI and user segmentation outputs"
-!git push origin main
 
